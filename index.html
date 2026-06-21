@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pong Game - Play Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>PONG GAME</h1>
+        <div class="scoreboard">
+            <div class="score">
+                <span class="label">Player</span>
+                <span class="points" id="playerScore">0</span>
+            </div>
+            <div class="score">
+                <span class="label">Computer</span>
+                <span class="points" id="computerScore">0</span>
+            </div>
+        </div>
+
+        <div class="game-info">
+            <p>Use <strong>Arrow Keys (↑/↓)</strong> or <strong>W/S</strong> to move the left paddle</p>
+        </div>
+
+        <div class="game-board" id="gameBoard">
+            <div class="paddle player-paddle" id="playerPaddle"></div>
+            <div class="ball" id="ball"></div>
+            <div class="paddle computer-paddle" id="computerPaddle"></div>
+            <div class="center-line"></div>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn">Start Game</button>
+            <button id="resetBtn" class="btn">Reset Score</button>
+        </div>
+
+        <div class="footer">
+            <p>Press <strong>SPACE</strong> to pause/resume | Press <strong>R</strong> to reset score</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
